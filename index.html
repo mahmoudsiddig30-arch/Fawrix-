@@ -1,46 +1,81 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FAWRIX</title>
+<title>FAWRIX UK</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#0A0A5C;color:#fff;overflow-x:hidden}
-.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(180deg,#0A0A5C 0%,#1A1A8A 60%,#FF7A00 150%)}
-.logo{width:230px;height:auto;margin-bottom:10px;border-radius:50%;border:4px solid #FF7A00}
-h1{font-size:4.2rem;letter-spacing:10px;margin-bottom:5px;color:#fff}
-h1 span{color:#FF7A00}
-.tagline{font-size:1.3rem;color:#FFB066;margin-bottom:35px}
-.btn{display:inline-block;background:#FF7A00;color:#fff;padding:16px 35px;border-radius:50px;font-weight:bold;text-decoration:none;font-size:1.1rem;box-shadow:0 5px 20px rgba(255,122,0,0.5)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;max-width:1000px;width:100%;margin-top:40px}
-.card{background:#12127A;border:2px solid #FF7A00;border-radius:15px;padding:30px}
-.card h3{font-size:1.5rem;margin-bottom:10px;color:#FF9A2E}
-.card p{color:#E0E0FF;line-height:1.6}
-.footer{margin-top:50px;color:#FFB066;font-size:0.9rem}
+body{font-family:Arial,sans-serif;margin:0;padding:0;background:#f4f4f4}
+header{background:#0a1e3c;color:#fff;padding:20px;text-align:center}
+.hero{background:#ff9d00;padding:30px;text-align:center;color:#fff}
+.btn{background:#0a1e3c;color:#fff;padding:12px 20px;text-decoration:none;border-radius:8px;display:inline-block;margin-top:10px}
+.products{display:flex;flex-wrap:wrap;gap:15px;justify-content:center;padding:20px}
+.card{border:1px solid #ddd;border-radius:12px;padding:15px;width:260px;text-align:center;background:#fff}
+.card img{width:100%;border-radius:10px}
+footer{background:#0a1e3c;color:#fff;text-align:center;padding:15px}
 </style>
 </head>
 <body>
+<header>
+<h1>FAWRIX</h1>
+<p>Made in London - Style, Quality & Trust</p>
+</header>
 <div class="hero">
-<img class="logo" src="logo.png" alt="FAWRIX Logo">
-<h1>FAW<span>RIX</span></h1>
-<p class="tagline">Wear the Future</p>
-<a class="btn" href="#">Coming Soon - Join Waitlist</a>
-<div class="grid">
-<div class="card">
-<h3>Clothing</h3>
-<p>Premium streetwear designed for the bold.</p>
+<h2>New Collection - FAWRIX UK</h2>
+<p>Discover the latest FAWRIX fashion - Jackets, T-Shirts & Hoodies</p>
+<a class="btn" href="#shop">Shop Now</a>
 </div>
+<div class="products" id="shop">
 <div class="card">
-<h3>Accessories</h3>
-<p>Complete your look with signature pieces.</p>
+<img src="logo.png">
+<h3>FAWRIX Jacket</h3>
+<p>£49.99</p>
+<a class="btn" href="#">Buy Now</a>
 </div>
 <div class="card">
-<h3>Coming Soon</h3>
-<p>New drops loading. Stay tuned.</p>
+<img src="logo.png">
+<h3>FAWRIX T-Shirt</h3>
+<p>£24.99</p>
+<a class="btn" href="#">Buy Now</a>
+</div>
+<div class="card">
+<img src="logo.png">
+<h3>FAWRIX Hoodie</h3>
+<p>£39.99</p>
+<a class="btn" href="#">Buy Now</a>
 </div>
 </div>
-<p class="footer">© 2026 FAWRIX. All rights reserved.</p>
+
+<!-- FAWRIX TAXI & DELIVERY -->
+<section style="padding:30px 15px;text-align:center;background:#fff">
+<h2 style="color:#0a1e3c;font-size:28px">FAWRIX Taxi & Delivery</h2>
+<p style="color:#555">تاكسي و دليفري في لندن - سريع و آمن</p>
+<img src="fawrix-1.png" style="width:100%;max-width:900px;border-radius:20px;margin-bottom:20px">
+<div style="display:flex;gap:15px;justify-content:center;flex-wrap:wrap">
+<div style="width:280px">
+<img src="fawrix-2.png" style="width:100%;border-radius:15px">
+<h3>تتبع الطلب</h3>
+<p>تعرف طلبك وين وصل</p>
 </div>
+<div style="width:280px">
+<img src="fawrix-3.png" style="width:100%;border-radius:15px">
+<h3>استلام من المحل</h3>
+<p>اطلب اونلاين واستلم</p>
+</div>
+<div style="width:280px">
+<img src="fawrix-4.png" style="width:100%;border-radius:15px">
+<h3>توصيل سريع</h3>
+<p>دليفري سريع في كل لندن</p>
+</div>
+</div>
+<br>
+<a href="#" style="background:#ff9d00;color:#fff;padding:14px 30px;border-radius:25px;text-decoration:none;font-weight:bold">اطلب الآن</a>
+</section>
+
+<footer>
+<p>© 2026 FAWRIX UK - All Rights Reserved</p>
+</footer>
 </body>
 </html>
